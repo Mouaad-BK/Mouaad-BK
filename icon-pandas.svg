@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="100" viewBox="0 0 112 100">
+<rect x="1" y="1" width="110" height="98" rx="16" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<svg x="43.45" y="14.00" width="25.10" height="40.00" viewBox="0 0 256 408"><path fill="#130754" d="M71.478 24.072h44.504v92.41H71.478zm0 189.825h44.504v92.409H71.478zM0 100.057h44.505v307.175H0zm141.496 190.084H186v92.409h-44.504zm0-189.973H186v92.41h-44.504zM211.496 0H256v307.174h-44.505z"/><path fill="#ffca00" d="M71.478 143.454h44.505v43.6H71.478z"/><path fill="#e70488" d="M141.496 219.55h44.505v43.6h-44.505z"/></svg>
+<text x="56" y="82" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#24292f">Pandas</text>
+</svg>

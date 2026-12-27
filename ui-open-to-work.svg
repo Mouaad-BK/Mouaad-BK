@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="44" viewBox="0 0 470 44">
+<rect x="1" y="1" width="468" height="42" rx="21" fill="#ffffff" stroke="#2ea043" stroke-width="2"/>
+<circle cx="26" cy="22" r="6" fill="#2ea043"><animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="44" y="28" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#24292f">Open to a PFE internship in Data Engineering</text>
+</svg>

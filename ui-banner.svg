@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#060d1a"/><stop offset="0.55" stop-color="#0a2a55"/><stop offset="1" stop-color="#0078d4"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00c6ff"/><stop offset="1" stop-color="#0078d4"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.12"/></pattern>
+</defs>
+<rect width="1200" height="300" fill="url(#bg)"/>
+<rect width="1200" height="300" fill="url(#dots)"/>
+<g stroke="#00c6ff" stroke-opacity="0.55" stroke-width="2" fill="none" stroke-dasharray="8 10">
+<path d="M0 252 H170 Q190 252 190 232 V232 Q190 212 210 212 H420"><animate attributeName="stroke-dashoffset" from="0" to="-72" dur="2.4s" repeatCount="indefinite"/></path>
+<path d="M1200 48 H1030 Q1010 48 1010 68 Q1010 88 990 88 H800"><animate attributeName="stroke-dashoffset" from="0" to="72" dur="2.4s" repeatCount="indefinite"/></path>
+</g>
+<g fill="#0b1f3a" stroke="#00c6ff" stroke-width="2">
+<circle cx="190" cy="232" r="7"/><circle cx="420" cy="212" r="7"/><circle cx="1010" cy="68" r="7"/><circle cx="800" cy="88" r="7"/>
+</g>
+<text x="600" y="150" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="800" font-size="66" letter-spacing="5" fill="#ffffff">MOUAAD BOUISHAK</text>
+<rect x="520" y="172" width="160" height="4" rx="2" fill="url(#acc)"/>
+<text x="600" y="224" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="500" font-size="32" letter-spacing="8" fill="#8fdcff">Data Engineer</text>
+</svg>
